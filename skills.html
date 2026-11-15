@@ -767,6 +767,13 @@ body,.card-content p,.tag,.pill-badge{font-family:'Lora',Georgia,serif}
 @media(max-width:1200px){.skills-expertise-section{padding-top:140px}}
 @media(max-width:600px){.skills-expertise-section{padding-top:125px}}
 
+/* Reference-inspired subtle dotted paper background — no other styling changed. */
+html, body { background-color: #faf7f3; }
+body { background: #faf7f3; }
+body::before {
+  background: radial-gradient(circle, rgba(150,135,120,.20) 1px, transparent 1.5px) 0 0 / 30px 30px,
+              radial-gradient(ellipse at 5% 45%, rgba(255,111,35,.13), transparent 55%) 0 0 / 100% 100% !important;
+}
 </style><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Lora:wght@400;500;600&amp;display=swap" rel="stylesheet"/><meta content="#fbf6f1" name="theme-color"/></head>
 <body>
 <!-- Shared portfolio navbar -->
@@ -1039,4 +1046,5 @@ startTypewriter(document.getElementById('typed-skills'), ['Toolkit', 'Analytics 
 </script>
 </body>
 </html>
+
 
