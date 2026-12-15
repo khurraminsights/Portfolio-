@@ -180,8 +180,6 @@ Choose a project by subject below. Each link opens its source repository.
 
 - [Freelancer Earnings Tracker in Pakistan SQL Portfolio Project](https://github.com/khurraminsights/Freelancer-Earnings-Tracker-in-Pakistan-SQL-Portfolio-Project)
 
-- [M Language Functions Explained Power Query](https://github.com/khurraminsights/M-Language-Functions-Explained-Power-Query-)
-
 
 ### Other projects and dashboards
 
@@ -234,6 +232,8 @@ Choose a project by subject below. Each link opens its source repository.
 
 
 ### Portfolio and learning resources
+
+- [Khurram Naveed · GitHub profile](https://github.com/khurraminsights/khurraminsights)
 
 - [Dashboards](https://github.com/khurraminsights/Dashboards-)
 
