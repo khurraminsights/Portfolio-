@@ -9,9 +9,9 @@
 
 <a href="https://github.com/khurraminsights"><img src="https://img.shields.io/badge/GitHub-Explore_Projects-181717?logo=github&logoColor=white" alt="GitHub"></a>
 <a href="https://www.linkedin.com/in/khurram-naveed-0083851aa/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://khurramnaveed3233.github.io/Portfolio-/"><img src="https://img.shields.io/badge/Portfolio-Visit_Website-238636" alt="Portfolio Website"></a>
+<a href="https://khurraminsights.github.io/Portfolio-/"><img src="https://img.shields.io/badge/Portfolio-Visit_Website-238636" alt="Portfolio Website"></a>
 
-**62 repositories** · **SQL & BI case studies** · **Dashboards and certifications**
+**[Browse public repositories](https://github.com/khurraminsights?tab=repositories)** · **SQL & BI case studies** · **Dashboards and certifications**
 
 [Featured Work](#-featured-case-studies) • [Project Gallery](#-project-gallery) • [Certifications](#-certifications--learning) • [All Repositories](#-complete-repository-directory)
 
@@ -102,12 +102,17 @@ These images are linked to the certificate/learning repositories where available
 
 ## 📚 Complete Repository Directory
 
-The visual galleries above feature projects with available screenshots. The list below includes **all 62 repositories**, including those without a matching portfolio thumbnail.
+Choose a project by subject below. Each link opens its source repository.
 
 <details>
 <summary>Browse the full repository list</summary>
 
-### Projects with preview images (34)
+### Featured retail and distribution projects
+
+- [Charcoal · Stockouts, supplier delivery and DAX filter testing](https://github.com/khurraminsights/charcoal-retail-sales-inventory-analytics)
+- [itel · Regional sales, returns and inventory](https://github.com/khurraminsights/itel-Pakistan-Analytics)
+
+### Projects with preview images
 
 - [End to End Data Analytics Case Study NexaDistrib International](https://github.com/khurraminsights/End-to-End-Data-Analytics-Case-Study-NexaDistrib-International)
 
@@ -178,8 +183,7 @@ The visual galleries above feature projects with available screenshots. The list
 - [M Language Functions Explained Power Query](https://github.com/khurraminsights/M-Language-Functions-Explained-Power-Query-)
 
 
-
-### Other projects and dashboards (16)
+### Other projects and dashboards
 
 - [BlinkIt s Sales Performance and Customer Behavio](https://github.com/khurraminsights/BlinkIt-s-Sales-Performance-and-Customer-Behavio)
 
@@ -214,8 +218,7 @@ The visual galleries above feature projects with available screenshots. The list
 - [TrendMart SQL Analytics Project](https://github.com/khurraminsights/TrendMart_SQL_Analytics_Project.pd)
 
 
-
-### Certificates (6)
+### Certificates
 
 - [Google Data Analytics Professional Certificate](https://github.com/khurraminsights/Google-Data-Analytics-Professional-Certificate-)
 
@@ -230,8 +233,7 @@ The visual galleries above feature projects with available screenshots. The list
 - [NSW Data Analytics Certificate](https://github.com/khurraminsights/NSW-Data-Analytics-Certificate)
 
 
-
-### Portfolio and learning resources (7)
+### Portfolio and learning resources
 
 - [Dashboards](https://github.com/khurraminsights/Dashboards-)
 
@@ -241,12 +243,11 @@ The visual galleries above feature projects with available screenshots. The list
 
 - [Projects](https://github.com/khurraminsights/Projects)
 
-- [SQL   Structered Query Language](https://github.com/khurraminsights/SQL---Structered-Query-Language)
+- [SQL study notes in Roman Urdu](https://github.com/khurraminsights/SQL---Structered-Query-Language)
 
-- [sql academy](https://github.com/khurraminsights/sql-academy)
+- [SQL Academy](https://github.com/khurraminsights/sql-academy)
 
 - [SQL Server Functions Categorized](https://github.com/khurraminsights/SQL-Server-Functions-Categorized)
-
 
 
 </details>
@@ -259,9 +260,8 @@ The visual galleries above feature projects with available screenshots. The list
 
 **Explore the projects, review the code and browse the dashboards.**
 
-[GitHub](https://github.com/khurraminsights) · [LinkedIn](https://www.linkedin.com/in/khurram-naveed-0083851aa/) · [Portfolio Website](https://khurramnaveed3233.github.io/Portfolio-/)
+[GitHub](https://github.com/khurraminsights) · [LinkedIn](https://www.linkedin.com/in/khurram-naveed-0083851aa/) · [Portfolio Website](https://khurraminsights.github.io/Portfolio-/)
 
 <sub>Portfolio compiled from repositories and image assets maintained under the khurraminsights GitHub account. Project files and documentation are authoritative for each individual case study.</sub>
 
 </div>
-
