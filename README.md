@@ -21,7 +21,7 @@
 
 ## 👋 About Me
 
-I am a **data analytics portfolio builder** focused on SQL-based analysis, business intelligence reporting and communicating operational insights. My public projects explore sales performance, e-commerce, supply chains, logistics, HR, healthcare and customer behavior. I use analytical methods such as joins, CTEs, window functions, DAX and interactive dashboard design **where documented by the individual project**.
+I am a **Data Analyst** focused on SQL-based analysis, business intelligence reporting and communicating operational insights. My public projects explore sales performance, e-commerce, supply chains, logistics, HR, healthcare and customer behavior. I use analytical methods such as joins, CTEs, window functions, DAX and interactive dashboard design **where documented by the individual project**.
 
 **What recruiters can explore:** SQL queries · data models · business problem statements · dashboards · documented findings · recommendations · presentation assets.
 
@@ -42,7 +42,9 @@ I am a **data analytics portfolio builder** focused on SQL-based analysis, busin
 
 ## 🌟 Featured Case Studies
 
-My recommended starting point for recruiters: **hands-on analytical case studies with business questions, technical approaches and written documentation**.
+**[Charcoal Retail Analytics](https://github.com/khurraminsights/charcoal-retail-sales-inventory-analytics)** · SQL Server and Power BI
+
+I used simulated retail data to identify 152 product and location pairs with no stock. The dashboard also tracks supplier delivery times so a buyer can investigate delays before prioritizing replenishment.
 
 <table>
 <tr><td align="center" width="50%" valign="top"><a href="https://github.com/khurraminsights/End-to-End-Data-Analytics-Case-Study-NexaDistrib-International"><img src="https://raw.githubusercontent.com/khurraminsights/Portfolio-/main/Thumbnail%20dashboard.png" alt="NexaDistrib | Global Supply Chain Analytics preview" width="100%"></a><br><strong><a href="https://github.com/khurraminsights/End-to-End-Data-Analytics-Case-Study-NexaDistrib-International">NexaDistrib | Global Supply Chain Analytics</a></strong><br><sub>SQL · Supply Chain · BI</sub></td><td align="center" width="50%" valign="top"><a href="https://github.com/khurraminsights/Amazon-E-Commerce-SQL-Project"><img src="https://raw.githubusercontent.com/khurraminsights/Portfolio-/main/AmazonPowerBI.png" alt="Amazon | E-Commerce Analytics preview" width="100%"></a><br><strong><a href="https://github.com/khurraminsights/Amazon-E-Commerce-SQL-Project">Amazon | E-Commerce Analytics</a></strong><br><sub>SQL · Power BI</sub></td></tr>
@@ -101,6 +103,9 @@ These images are linked to the certificate/learning repositories where available
 ## 📚 Complete Repository Directory
 
 The visual galleries above feature projects with available screenshots. The list below includes **all 62 repositories**, including those without a matching portfolio thumbnail.
+
+<details>
+<summary>Browse the full repository list</summary>
 
 ### Projects with preview images (34)
 
@@ -243,6 +248,8 @@ The visual galleries above feature projects with available screenshots. The list
 - [SQL Server Functions Categorized](https://github.com/khurraminsights/SQL-Server-Functions-Categorized)
 
 
+
+</details>
 
 ---
 
