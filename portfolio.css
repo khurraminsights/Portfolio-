@@ -128,3 +128,27 @@
  .skills-page .page-intro h1{font-size:2.75rem}
  .skills-page .page-intro .intro{font-size:16px}
 }
+
+/* Certifications page only: feature the first complete row while retaining all filters. */
+@media(min-width:841px){
+ .certifications-page .page-intro{padding-block:24px 16px}
+ .certifications-page .page-intro h1{margin-block:5px 10px;font-size:clamp(2.8rem,4.3vw,3.8rem)}
+ .certifications-page .page-intro .intro{max-width:100%;font-size:17px;line-height:1.5}
+ .certifications-page .gallery-section{padding-top:16px}
+ .certifications-page .filter-bar{gap:10px;margin-bottom:4px}
+ .certifications-page .filters{gap:6px}
+ .certifications-page .filters button{padding-inline:10px}
+ .certifications-page .search input{width:205px}
+ .certifications-page .result-count{margin-block:6px 10px}
+ .certifications-page .certificate-media img{aspect-ratio:16/10;object-fit:contain;padding:8px}
+}
+@media(min-width:841px) and (max-height:760px){
+ .certifications-page .page-intro{padding-block:13px 10px}
+ .certifications-page .page-intro h1{font-size:clamp(2.45rem,3.6vw,3.2rem);margin-block:3px 6px}
+ .certifications-page .page-intro .intro{font-size:16px;line-height:1.45}
+ .certifications-page .gallery-section{padding-top:10px}
+ .certifications-page .filter-bar{gap:8px}
+ .certifications-page .filters button,.certifications-page .search input{padding-block:6px}
+ .certifications-page .result-count{margin-block:4px 8px}
+ .certifications-page .certificate-media img{max-height:clamp(175px,35vh,255px);padding:6px;object-fit:contain}
+}
