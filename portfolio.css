@@ -171,3 +171,6 @@
 @media(prefers-reduced-motion:no-preference){.site-header nav a[aria-current=page]{animation:nav-pill-enter .2s ease-out both}}
 @media(max-width:840px){.site-header nav a,.site-header nav a[aria-current=page]{border-radius:999px}}
 @media(prefers-reduced-motion:reduce){.site-header nav a,.site-header nav a::before{transition:none;animation:none}.site-header nav a:active{transform:none}}
+
+/* Homepage portrait: show the original complete round photograph without cropping. */
+.hero-backdrop .hero-photo img{aspect-ratio:1/1;object-fit:contain;object-position:center}
