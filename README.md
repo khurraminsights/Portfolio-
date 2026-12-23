@@ -1,6 +1,6 @@
 # Khurram Naveed — Data Analyst & Power BI Portfolio
 
-I build business intelligence reports using SQL Server, Power BI, DAX, Power Query and Excel. My focus is reliable analysis of retail sales, inventory, operations and customer behavior.
+Reporting Analyst with 2+ years of operational reporting experience at Al-Shahab Cattle Feed Mills, Arifwala (Jan 2024 – Mar 2026), preparing Excel management reports and reconciling records. My independent portfolio demonstrates SQL Server, Power BI, DAX, Power Query and Excel across retail sales, inventory and operations. Open to Data Analyst and Reporting Analyst opportunities in Lahore and Islamabad.
 
 **[Visit portfolio website](https://khurraminsights.github.io/Portfolio-/)** · [Download résumé](KhurramResume.pdf) · [LinkedIn](https://www.linkedin.com/in/khurram-naveed-0083851aa/) · [GitHub profile](https://github.com/khurraminsights)
 
@@ -8,7 +8,7 @@ I build business intelligence reports using SQL Server, Power BI, DAX, Power Que
 
 ### [Charcoal · Inventory & supplier analytics](https://github.com/khurraminsights/charcoal-retail-sales-inventory-analytics/blob/main/README.md)
 
-[![Charcoal · Inventory & supplier analytics preview](Charcoal.png)](https://github.com/khurraminsights/charcoal-retail-sales-inventory-analytics/blob/main/README.md)
+[![Charcoal report screenshot](charcoal-report-preview.webp)](https://github.com/khurraminsights/charcoal-retail-sales-inventory-analytics/blob/main/README.md)
 
 **Project finding:** 152 → 15 — Network vs. selected-store stockouts. Corrected DAX filter context so an inventory decision reflects the selected store, not the entire network.
 
@@ -18,24 +18,27 @@ I build business intelligence reports using SQL Server, Power BI, DAX, Power Que
 
 [![itel · Sales & operations analytics preview](itel%20Pakistan.png)](https://github.com/khurraminsights/itel-Pakistan-Analytics)
 
-**Project finding:** 12,000 — Synthetic sales records analyzed. Validated nine tables, modeled 16 relationships and compared regional sales, returns, targets and warehouse inventory.
+**Project finding:** 12,000 synthetic sales records validated across nine staging tables. The report has five pages for sales, returns and inventory. The image is a design preview; open the original [Power BI report](https://github.com/khurraminsights/itel-Pakistan-Analytics/blob/main/itel_Pakistan_Analytics.pbix) and [validation SQL](https://github.com/khurraminsights/itel-Pakistan-Analytics/blob/main/02_validate_stage_tables.sql).
 
 **Tools:** SQL Server · Power BI · 5 report pages.
 
-### [Stylo · Retail profitability](https://github.com/khurraminsights/Stylo-Retail-Operations-Dashboard-Power-BI-)
+### [Tobacco · Production & sales analytics](https://github.com/khurraminsights/Tobacco-Enterprise-Analytics-Production-Sales-Efficiency)
 
-[![Stylo · Retail profitability preview](stylo%20dashboard.png)](https://github.com/khurraminsights/Stylo-Retail-Operations-Dashboard-Power-BI-)
+[![Tobacco report preview](tobacco-report-preview.webp)](https://github.com/khurraminsights/Tobacco-Enterprise-Analytics-Production-Sales-Efficiency)
 
-**Project finding:** 60 — Stores compared in the simulated dataset. Built a seven-dimension star schema to compare store margins, product mix and online versus in-store performance.
+**Project finding:** PKR 15,316,700 gross sales across 150 source rows. Reconciled source totals and demonstrated why rejection rates must be weighted by production volume. The monthly target scope limitation is documented.
 
-**Tools:** Power Query · DAX · 3 report pages.
+**Tools:** Power BI · Power Query · DAX · CSV reconciliation.
 
+### [Excel service performance · Call Centre](https://github.com/khurraminsights/Call-Centre-Data-Analysis-Dashboard-)
 
-> Portfolio context: These three projects use simulated or synthetic datasets. The results are not actual performance of the referenced brands, and recommendations are not implemented business outcomes. Some cover images are design previews; inspect the source repositories and report files for the implementation.
+**Reconciled evidence:** 1,000 unique practice calls in 2023; 96,623 total recorded Purchase Amount. Checked the difference between 307 ratings rounded to five and 29 exact five-star scores. The original Excel workbook and reproducibility steps are linked.
+
+> Portfolio context: These are independent portfolio practice projects. The results are not actual performance of the referenced brands, and recommendations are not implemented business outcomes. Some cover images are design previews; inspect the source repositories and report files for the implementation.
 
 ## Explore the portfolio
 
-- [All 24 website projects](https://khurraminsights.github.io/Portfolio-/projects.html)
+- [All 27 website projects](https://khurraminsights.github.io/Portfolio-/projects.html)
 - [Technical skills](https://khurraminsights.github.io/Portfolio-/skills.html)
 - [Certifications and credential links](https://khurraminsights.github.io/Portfolio-/certifications.html)
 - [Contact](https://khurraminsights.github.io/Portfolio-/contact.html)
@@ -53,6 +56,7 @@ Choose a project by subject below. Each link opens its source repository.
 
 - [Charcoal · Stockouts, supplier delivery and DAX filter testing](https://github.com/khurraminsights/charcoal-retail-sales-inventory-analytics)
 - [itel · Regional sales, returns and inventory](https://github.com/khurraminsights/itel-Pakistan-Analytics)
+- [Tobacco · Reconciled sales and production quality](https://github.com/khurraminsights/Tobacco-Enterprise-Analytics-Production-Sales-Efficiency)
 
 ### Projects with preview images
 
@@ -72,7 +76,7 @@ Choose a project by subject below. Each link opens its source repository.
 
 - [Tobacco Enterprise Analytics Production Sales Efficiency](https://github.com/khurraminsights/Tobacco-Enterprise-Analytics-Production-Sales-Efficiency)
 
-- [Stylo Retail Operations Dashboard Power BI](https://github.com/khurraminsights/Stylo-Retail-Operations-Dashboard-Power-BI-)
+- [Stylo Retail Operations Dashboard (saved report design; missing transaction source documented)](https://github.com/khurraminsights/Stylo-Retail-Operations-Dashboard-Power-BI-)
 
 - [EdTech Online Courses Analysis](https://github.com/khurraminsights/EdTech-Online-Courses-Analysis)
 
