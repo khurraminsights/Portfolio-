@@ -85,3 +85,25 @@
  .about-page .about-copy p{margin-block:8px}
  .about-page .about-copy .actions{margin-top:12px}
 }
+
+/* Projects page only: keep the introductory text and filters, bring featured previews into view. */
+@media(min-width:841px){
+ .projects-page .page-intro{padding-block:24px 16px}
+ .projects-page .page-intro h1{margin-block:5px 10px;font-size:clamp(2.8rem,4.3vw,3.8rem)}
+ .projects-page .page-intro .intro{max-width:100%;font-size:17px;line-height:1.5}
+ .projects-page .gallery-section{padding-top:16px}
+ .projects-page .gallery-section>.note{margin-bottom:12px;padding-block:6px;line-height:1.5}
+ .projects-page .filter-bar{gap:12px;margin-bottom:4px}
+ .projects-page .result-count{margin-block:6px 10px}
+}
+@media(min-width:841px) and (max-height:760px){
+ .projects-page .page-intro{padding-block:13px 10px}
+ .projects-page .page-intro h1{font-size:clamp(2.45rem,3.6vw,3.2rem);margin-block:3px 6px}
+ .projects-page .page-intro .intro{font-size:16px;line-height:1.45}
+ .projects-page .gallery-section{padding-top:10px}
+ .projects-page .gallery-section>.note{padding-block:4px;margin-bottom:8px}
+ .projects-page .filters button{padding-block:6px}
+ .projects-page .search input{padding-block:6px}
+ .projects-page .result-count{margin-block:4px 8px}
+ .projects-page .gallery-card .media img{max-height:clamp(170px,32vh,245px);object-fit:contain}
+}
